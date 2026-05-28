@@ -174,7 +174,7 @@ Nikhil Malagar
 
 B.Tech CSE (AI & ML)
 
-Passionate about Artificial Intelligence, Machine Learning, and Full Stack Development.
+Passionate about Artificial Intelligence, Machine Learning.
 
 ---
 
