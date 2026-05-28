@@ -1,0 +1,82 @@
+# Virtual Environment
+
+venv/
+.env/
+
+# Python Cache Files
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook Checkpoints
+
+.ipynb_checkpoints/
+
+# Streamlit Cache
+
+.streamlit/
+
+# TensorBoard Logs
+
+logs/
+runs/
+
+# Model Checkpoints (Optional)
+
+*.ckpt
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# IDE Files
+
+.vscode/
+.idea/
+
+# Environment Variables
+
+.env
+
+# Temporary Files
+
+*.tmp
+*.temp
+
+# Build Files
+
+build/
+dist/
+*.egg-info/
+
+# Python Packaging
+
+pip-wheel-metadata/
+
+# Pytest
+
+.pytest_cache/
+
+# Coverage Reports
+
+.coverage
+htmlcov/
+
+# Optional: Ignore Large Model Files
+
+# Uncomment if you don't want to upload models
+
+# *.h5
+
+# *.pkl
+
+# Keep Important Files
+
+!churn_model.h5
+!scaler.pkl
+!onehot_encoder.pkl
+!label_encoders.pkl
+!Churn_Modelling.csv
